@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head1" class="head1">Heading 1</h1>
+    <h1 id="head2" class="head1">Heading 2</h1>
+    <h1 id="head3" class="head1">Heading 3</h1>
+</body>
+<script> 
+    //document.getElementById("head1");
+   let headclass= document.getElementsByClassName("head1");
+   headclass[1].style.color="red";
+   //console.log(headclass[1]);
+   headclass[2].style.color="green";
+
+ const ulist=document.createElement("ul");
+ const li1= document.createElement("li");
+ li1.innerHTML="Apple";
+const li2= document.createElement("li");
+ li2.innerHTML="Samsung";
+const li3= document.createElement("li");
+ li3.innerHTML="Nokia";
+ const li4= document.createElement("li");
+ li4.innerHTML="Oneplus";
+ const li5= document.createElement("li");
+ li5.innerHTML="Nothing";
+ ulist.appendChild(li1);
+ ulist.appendChild(li2);
+ ulist.appendChild(li3);
+ ulist.appendChild(li4);
+ ulist.appendChild(li5);
+ ulist.setAttribute("type","square");
+ document.body.appendChild(ulist);
+ 
+
+</script>
+</html>

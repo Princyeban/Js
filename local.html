@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="storeData()">Store</button>
+    <button onclick="viewData()">View</button>
+    <button onclick="removeData()">Remove</button>
+    
+    <script>
+        let user={
+            userName : "Eban",
+            userAge : 20,
+            userPlace : "TVM"
+        }
+        function storeData(){
+            localStorage.setItem("name","Princy Eban");
+            localStorage.setItem("Age",20);
+            localStorage.setItem(JSON.stringify(user));
+        }
+        
+        function viewData(){
+            alert(localStorage.getItem("name"));
+        }
+        
+        function removeData(){
+            const Re=localStorage.getItem("name");
+            localStorage.removeItem("name");
+            alert(Re);
+        }
+
+
+
+        
+    </script>
+</body>
+</html>

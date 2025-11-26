@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+</head>
+  <body>
+    <div class="container mt-2 w-75">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h1>ToDo App</h1>
+                <span>Tasks<sup id="numberOfTasks">0</sup></span>
+            </div>
+            <div class="card-body">
+                <div class="btn-group w-100">
+                    <input type="text" id="inputField" list="tasksuggestions" class="btn btn-light text-start col-12" placeholder="Enter task to be added" onkeypress="handlekeypress(event)" />
+                    <datalist id="tasksuggestions">
+                      <option value="Have Food">Have Food</option>
+                      <option value="Have Medicine">Have Medicine</option>
+                      <option value="Drink Water">Drink Water</option>
+                      <option value="Wash Clothes">Wash Clothes</option>
+                      <option value="Wash Car"></option>
+                    </datalist>
+                    <button class="btn btn-success col-1" style="min-width: 30px;" onclick="handleAddTask()">+</button>
+                </div>
+            </div>
+        </div>
+        <div class="mx-2 mt-3">
+            <h4>Tasks to be Done</h4>
+            <div id="taskList" class="w-75 container"></div>
+        </div>
+    </div>
+    <script src="todo.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous">
+    </script>
+  </body>
+</html>
